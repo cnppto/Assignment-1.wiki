@@ -1,4 +1,4 @@
-### วิธีการPull code จากGitHub ไป Jenkins 
+### วิธีการPull code จากGitHub ไป Jenkins :relaxed:
 
 - เลือก New Item ที่หน้า Dashboard
 
@@ -21,11 +21,11 @@
 
 ![](https://github.com/cnppto/Assignment-1/blob/master/image_jenkins/Build%20Trigger%20%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%81%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5.PNG)
 
-เมื่อดำเนินการเสร็จ ทำการ Save ข้อมูล 
+เมื่อดำเนินการเสร็จ ทำการ Save ข้อมูล :grin:
 - program จะมาที่หน้าproject ให้ทำการ Build Now เพื่อดูผลกรทำงาน
 
 ![](https://github.com/cnppto/Assignment-1/blob/master/image_jenkins/%E0%B9%80%E0%B8%8A%E0%B9%87%E0%B8%84%20pullcode.PNG)
 
-- ผลการทำงานจะแสดงดังนี้
+- ผลการทำงานจะแสดงดังนี้ :kissing_closed_eyes:
 
 ![](https://github.com/cnppto/Assignment-1/blob/master/image_jenkins/%E0%B8%9C%E0%B8%A5pull%20code.PNG)
