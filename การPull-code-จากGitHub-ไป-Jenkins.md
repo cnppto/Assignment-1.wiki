@@ -1,4 +1,4 @@
-### การPull code จากGitHub ไป Jenkins 
+### วิธีการPull code จากGitHub ไป Jenkins 
 
 - เลือก New Item ที่หน้า Dashboard
 
